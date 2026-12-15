@@ -3,7 +3,7 @@ import '@/styles/globals.scss'
 import '@fontsource/open-sans/400.css'
 import '@fontsource/open-sans/600.css'
 import '@fontsource/open-sans/700.css'
-import { ViewTransitions } from 'astro:transitions'
+import { ClientRouter } from 'astro:transitions'
 
 interface Props {
   title: string
@@ -25,7 +25,7 @@ const {
     <meta name="description" content={description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title} - Astro Transitions Shop</title>
-    <ViewTransitions />
+    <ClientRouter />
   </head>
   <body class="bg-gradient-to-tl from-gray-500/5 via-transparent">
     <main
